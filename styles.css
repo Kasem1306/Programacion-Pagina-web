@@ -1,0 +1,67 @@
+:root {
+  --verde-cancha: #0f3d2e;
+  --azul-marino: #1b3a57;
+  --amarillo-tenis: #d4e157;
+  --fondo-claro: #f8f9fa;
+}
+
+body {
+  background-color: var(--fondo-claro);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar-matchpoint {
+  background-color: var(--verde-cancha);
+}
+
+.navbar-matchpoint .nav-link,
+.navbar-matchpoint .navbar-brand {
+  color: #ffffff;
+}
+
+.navbar-matchpoint .nav-link:hover,
+.navbar-matchpoint .nav-link.active {
+  color: var(--amarillo-tenis);
+}
+
+.btn-tenis {
+  background-color: var(--verde-cancha);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-tenis:hover {
+  background-color: var(--azul-marino);
+  color: #ffffff;
+}
+
+.badge-amarillo {
+  background-color: var(--amarillo-tenis);
+  color: #0f3d2e;
+  font-weight: 700;
+}
+
+.card-producto {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.card-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(15, 61, 46, 0.12);
+}
+
+.card-producto img {
+  height: 210px;
+  object-fit: cover;
+}
+
+.seccion-comunidad {
+  background-color: var(--azul-marino);
+  color: #ffffff;
+}
+
+footer {
+  background-color: #0b2239;
+  color: #cbd5e1;
+}
